@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6, #fbc2eb);
+            color: #263238;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            background: linear-gradient(to right, #ff512f, #dd2476);
+            padding: 20px;
+            border-radius: 15px;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        form {
+            background: linear-gradient(135deg, #ffffff, #e0f7fa);
+            max-width: 450px;
+            margin: 25px auto;
+            padding: 25px;
+            border: 3px solid #6a1b9a;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px #555555;
+        }
+
+        label {
+            color: #6a1b9a;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 7px;
+            border: 2px solid #80cbc4;
+            border-radius: 8px;
+            box-sizing: border-box;
+            background-color: #fffde7;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #e91e63;
+            outline: none;
+            background-color: #fce4ec;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #e91e63;
+        }
+
+        .message {
+            text-align: center;
+            color: #d81b60;
+            font-style: italic;
+            text-decoration: underline;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"] {
+            background: linear-gradient(to right, #11998e, #38ef7d);
+        }
+
+        input[type="reset"] {
+            background: linear-gradient(to right, #ee0979, #ff6a00);
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover {
+            transform: scale(1.08);
+            box-shadow: 0 4px 10px #888888;
+        }
+
+        footer {
+            text-align: center;
+            color: #4a148c;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="email">Email ID:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password"
+               name="password" required>
+        <br><br>
+
+        <label for="phone">Mobile Number:</label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="Enter mobile number">
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label for="department">Department:</label>
+        <select id="department" name="department">
+            <option value="">Select Department</option>
+            <option>Information Technology</option>
+            <option>Computer Science</option>
+            <option>Electronics and Communication</option>
+            <option>Electrical and Electronics</option>
+        </select>
+        <br><br>
+
+        <label>Interests:</label><br>
+        <input type="checkbox" name="interest" value="Sports"> Sports
+        <input type="checkbox" name="interest" value="Coding"> Coding
+        <input type="checkbox" name="interest" value="Music"> Music
+        <br><br>
+
+        <label for="address">Address:</label>
+        <textarea id="address" name="address"
+                  rows="4" placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <p class="message">
+            Check your details before submitting!
+        </p>
+
+        <center>
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </center>
+
+    </form>
+
+    <footer>
+        <p>Welcome to Student Registration Portal</p>
+    </footer>
+
+</body>
+</html>
